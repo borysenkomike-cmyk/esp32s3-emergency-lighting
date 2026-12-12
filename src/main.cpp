@@ -1,3 +1,4 @@
+#ifndef UNIT_TEST
 #include <Arduino.h>
 #include "EmergencyLightSystem.h"
 
@@ -11,3 +12,4 @@ void setup() {
 void loop() {
   emergencySystem.update();
 }
+#endif
