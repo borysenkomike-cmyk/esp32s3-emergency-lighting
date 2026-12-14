@@ -17,7 +17,6 @@ void EmergencyLightSystem::update() {
   unsigned long now = millis();
   bool hasPower = (digitalRead(Config::PIN_POWER_SENSE) == HIGH);
 
-  // Відстежуємо перехід HIGH -> LOW
   if (_lastPowerState && !hasPower) {
     startAlert(now);
   }
